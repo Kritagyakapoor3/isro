@@ -1,0 +1,8 @@
+{
+    "total_devices": 5,
+    "healthy_records": 34979,
+    "predicted_failures": 15021,
+    "average_latency": 40.9,
+    "average_cpu": 42.01,
+    "average_risk": 35.44
+}

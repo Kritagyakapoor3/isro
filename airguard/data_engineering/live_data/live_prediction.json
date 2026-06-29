@@ -1,0 +1,19 @@
+[{
+        "timestamp": "2026-06-27 18:00:00",
+        "site": "DELHI_HUB",
+        "predicted_issue": "MPLS_CONGESTION",
+        "confidence": 96,
+        "risk_score": 94,
+        "time_to_failure": "12 Minutes",
+        "recommended_action": "Shift traffic to backup SD-WAN tunnel"
+    },
+    {
+        "timestamp": "2026-06-27 18:02:00",
+        "site": "MUMBAI_BRANCH",
+        "predicted_issue": "BGP_FLAPPING",
+        "confidence": 91,
+        "risk_score": 88,
+        "time_to_failure": "18 Minutes",
+        "recommended_action": "Restart BGP Peer"
+    }
+]

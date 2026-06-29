@@ -1,0 +1,6 @@
+failure_type,recommended_action
+MPLS_CONGESTION,Shift traffic to backup SD-WAN tunnel
+BGP_FLAPPING,Restart BGP session and verify peer
+TUNNEL_FAILURE,Switch to alternate IPSec tunnel
+QOS_FAILURE,Reapply QoS policy and prioritize voice traffic
+ROUTER_OVERLOAD,Reduce load and monitor CPU utilization

@@ -1,0 +1,9 @@
+[{
+    "issue": "MPLS_CONGESTION",
+    "symptoms": [
+        "High bandwidth",
+        "High latency",
+        "Packet loss"
+    ],
+    "recommended_action": "Shift traffic to SD-WAN backup tunnel"
+}]

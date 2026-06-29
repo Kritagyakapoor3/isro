@@ -1,0 +1,13 @@
+[{
+        "title": "Critical MPLS Congestion",
+        "priority": "HIGH",
+        "description": "Delhi Hub bandwidth exceeded 90%",
+        "action": "Shift traffic immediately"
+    },
+    {
+        "title": "BGP Route Flapping",
+        "priority": "MEDIUM",
+        "description": "Mumbai Branch route instability",
+        "action": "Verify BGP peer"
+    }
+]

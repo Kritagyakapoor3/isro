@@ -1,0 +1,17 @@
+[{
+        "site": "DELHI_HUB",
+        "issue": "MPLS_CONGESTION",
+        "risk": 95,
+        "confidence": 97,
+        "time_to_failure": "12 Minutes",
+        "recommended_action": "Shift traffic to backup SD-WAN tunnel"
+    },
+    {
+        "site": "MUMBAI_BRANCH",
+        "issue": "BGP_FLAPPING",
+        "risk": 88,
+        "confidence": 93,
+        "time_to_failure": "18 Minutes",
+        "recommended_action": "Restart BGP session"
+    }
+]

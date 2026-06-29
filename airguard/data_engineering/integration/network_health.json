@@ -1,0 +1,22 @@
+[
+    {
+        "site":"BANGALORE_BRANCH",
+        "risk_score":36.172829582
+    },
+    {
+        "site":"DELHI_HUB",
+        "risk_score":35.2600536193
+    },
+    {
+        "site":"MUMBAI_BRANCH",
+        "risk_score":35.3390157281
+    },
+    {
+        "site":"NOIDA_DATACENTER",
+        "risk_score":35.3078530905
+    },
+    {
+        "site":"PUNE_BRANCH",
+        "risk_score":35.1091811414
+    }
+]
